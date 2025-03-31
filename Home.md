@@ -48,7 +48,7 @@ CollabCode is a real-time collaborative coding platform that allows multiple use
 - [Date]: [Summary]
 
 ## Resources
-- 
+- https://github.com/ExoOnix/OnixIDE
 
 ## Individual Documentation
 ### [Team Member 1]
